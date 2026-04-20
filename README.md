@@ -1,0 +1,6 @@
+-> CREATING A TO DO WEB APPLICTAION IN  DJANGO
+-> Created functions for adding the tasks
+-> Created functions for updating the tasks
+-> Created function for deleting the task
+-> Created function for marking the task to done
+-> Also managed error handling in my App
